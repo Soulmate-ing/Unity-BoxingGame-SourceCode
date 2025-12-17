@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c706b87b1b2c1b04d88543268b2d49b1, type: 3}
+  m_Name: NewKeyBindingConfig
+  m_EditorClassIdentifier: 
+  m_KeyBindings:
+  - Key: 113
+    CommandType: LeftHook
+    DisplayName: "\u5DE6\u52FE\u62F3"
+    IsEnabled: 1
+  - Key: 101
+    CommandType: RightHook
+    DisplayName: "\u53F3\u52FE\u62F3"
+    IsEnabled: 1
+  - Key: 114
+    CommandType: Uppercut
+    DisplayName: "\u4E0A\u52FE\u62F3"
+    IsEnabled: 1
+  - Key: 102
+    CommandType: Block
+    DisplayName: "\u9632\u5FA1"
+    IsEnabled: 1
+  - Key: 257
+    CommandType: LeftFrontKick
+    DisplayName: "\u5DE6\u524D\u8E22"
+    IsEnabled: 1
+  - Key: 257
+    CommandType: RightFrontKick
+    DisplayName: "\u53F3\u524D\u8E22"
+    IsEnabled: 1
+  - Key: 258
+    CommandType: LeftRoundhouseKick
+    DisplayName: "\u5DE6\u56DE\u65CB\u8E22"
+    IsEnabled: 1
+  - Key: 259
+    CommandType: RightRoundhouseKick
+    DisplayName: "\u53F3\u56DE\u65CB\u8E22"
+    IsEnabled: 1
+  - Key: 104
+    CommandType: Hello
+    DisplayName: "\u6253\u62DB\u547C"
+    IsEnabled: 1
+  - Key: 100
+    CommandType: HipHopDancing
+    DisplayName: "\u8857\u821E\u8DF3\u821E"
+    IsEnabled: 1
+  - Key: 8
+    CommandType: Dodge
+    DisplayName: "\u95EA\u907F"
+    IsEnabled: 1
+  - Key: 9
+    CommandType: Reset
+    DisplayName: "\u62C9\u5F00\u8DDD\u79BB"
+    IsEnabled: 1
+  m_UseDefaultBindings: 1
